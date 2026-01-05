@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">RiloAlarm</string>
+    <string name="action_settings">Settings</string>
+    <!-- Strings used for fragments for navigation -->
+    <string name="first_fragment_label">Rilo Alarm</string>
+    <string name="set_alarm">Trigger alarm in 10 seconds</string>
+    <string name="previous">Previous</string>
+</resources>
